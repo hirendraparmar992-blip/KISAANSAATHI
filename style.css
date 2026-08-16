@@ -1,0 +1,1326 @@
+/* =====================================================
+   किसान साथी - AGRICULTURE WEBSITE
+   ===================================================== */
+
+
+/* ================= BASIC ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family:
+        "Noto Sans Devanagari",
+        "Mangal",
+        Arial,
+        sans-serif;
+
+    background: #f7faf6;
+
+    color: #263326;
+
+    line-height: 1.6;
+}
+
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+
+button {
+    cursor: pointer;
+}
+
+
+input,
+select {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 1px solid #d4dfd1;
+
+    border-radius: 10px;
+
+    background: white;
+
+    color: #273327;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+
+input:focus,
+select:focus {
+    border-color: #4c9b4f;
+
+    box-shadow:
+        0 0 0 3px rgba(76, 155, 79, 0.12);
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+    width: 100%;
+
+    padding: 14px 6%;
+
+    background: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    border-bottom:
+        1px solid #e5ece2;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    box-shadow:
+        0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+
+.logo-area {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.logo {
+    width: 48px;
+
+    height: 48px;
+
+    border-radius: 14px;
+
+    background: #e8f5e5;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 27px;
+}
+
+
+.logo-area h1 {
+    font-size: 22px;
+
+    color: #247338;
+}
+
+
+.logo-area p {
+    font-size: 12px;
+
+    color: #718070;
+}
+
+
+.location-btn {
+    border: none;
+
+    background: #2e7d32;
+
+    color: white;
+
+    padding: 11px 17px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+
+.location-btn:hover {
+    background: #246528;
+
+    transform: translateY(-1px);
+}
+
+
+/* ================= MAIN ================= */
+
+main {
+    width: 100%;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    width: 88%;
+
+    max-width: 1250px;
+
+    margin: 35px auto;
+
+    padding: 45px;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eaf7e5,
+            #f7fbf3
+        );
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 30px;
+
+    overflow: hidden;
+}
+
+
+.tag {
+    display: inline-block;
+
+    padding: 7px 13px;
+
+    background: white;
+
+    color: #34763a;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+}
+
+
+.hero h2 {
+    font-size: clamp(30px, 5vw, 54px);
+
+    line-height: 1.2;
+
+    margin-bottom: 15px;
+
+    color: #263326;
+}
+
+
+.hero h2 span {
+    color: #2f8135;
+}
+
+
+.hero p {
+    max-width: 650px;
+
+    color: #607060;
+
+    font-size: 16px;
+}
+
+
+.hero-icon {
+    min-width: 160px;
+
+    height: 160px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 80px;
+
+    box-shadow:
+        0 10px 30px rgba(46, 125, 50, 0.08);
+}
+
+
+/* ================= SECTION ================= */
+
+.section {
+    width: 88%;
+
+    max-width: 1250px;
+
+    margin: 30px auto;
+
+    padding: 35px;
+
+    border-radius: 22px;
+
+    background: white;
+
+    box-shadow:
+        0 5px 25px rgba(32, 65, 30, 0.05);
+}
+
+
+.light-green {
+    background: #f0f8ed;
+}
+
+
+.section-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+.section-heading span {
+    color: #5f8362;
+
+    font-size: 14px;
+}
+
+
+.section-heading h2 {
+    color: #236c2c;
+
+    font-size: 27px;
+
+    margin-top: 2px;
+}
+
+
+.section-intro {
+    color: #667466;
+
+    margin-bottom: 25px;
+}
+
+
+/* ================= BUTTONS ================= */
+
+.green-btn {
+    border: none;
+
+    background: #e4f2e0;
+
+    color: #287333;
+
+    padding: 10px 15px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+
+.green-btn:hover {
+    background: #d5ebcf;
+}
+
+
+.primary-btn {
+    border: none;
+
+    background: #2e7d32;
+
+    color: white;
+
+    padding: 13px 22px;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    margin-top: 20px;
+
+    transition: 0.2s;
+}
+
+
+.primary-btn:hover {
+    background: #246528;
+
+    transform: translateY(-1px);
+}
+
+
+/* ================= STATUS ================= */
+
+.status {
+    padding: 12px 15px;
+
+    background: #f4f8f2;
+
+    border-radius: 10px;
+
+    color: #637163;
+
+    margin-bottom: 20px;
+
+    font-size: 14px;
+}
+
+
+/* ================= WEATHER ================= */
+
+.weather-main {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 25px;
+
+    align-items: stretch;
+}
+
+
+.current-weather {
+    padding: 25px;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #edf7ea,
+            #f9fcf7
+        );
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+.big-weather-icon {
+    font-size: 65px;
+
+    min-width: 85px;
+
+    text-align: center;
+}
+
+
+.current-weather h3 {
+    font-size: 38px;
+
+    color: #286b2e;
+}
+
+
+.current-weather p {
+    color: #667466;
+}
+
+
+#location {
+    margin-top: 6px;
+
+    font-size: 14px;
+}
+
+
+.weather-stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px;
+}
+
+
+.weather-stats div {
+    padding: 20px 10px;
+
+    border-radius: 15px;
+
+    background: #f6f9f5;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+.weather-stats span {
+    font-size: 25px;
+
+    margin-bottom: 7px;
+}
+
+
+.weather-stats b {
+    color: #2e7134;
+
+    font-size: 17px;
+}
+
+
+.weather-stats small {
+    color: #758075;
+
+    margin-top: 3px;
+}
+
+
+.sub-heading {
+    margin-top: 30px;
+
+    margin-bottom: 15px;
+
+    color: #315f35;
+}
+
+
+/* ================= FORECAST ================= */
+
+.forecast {
+    display: grid;
+
+    grid-template-columns:
+        repeat(7, 1fr);
+
+    gap: 10px;
+}
+
+
+.forecast-card {
+    background: #f7faf6;
+
+    border: 1px solid #e7eee4;
+
+    border-radius: 14px;
+
+    padding: 15px 8px;
+
+    text-align: center;
+}
+
+
+.forecast-card .day {
+    font-weight: bold;
+
+    color: #4e694f;
+
+    font-size: 13px;
+}
+
+
+.forecast-card .icon {
+    font-size: 28px;
+
+    margin: 8px 0;
+}
+
+
+.forecast-card .temp {
+    color: #276e30;
+
+    font-weight: bold;
+}
+
+
+.forecast-card .rain {
+    color: #637b65;
+
+    font-size: 12px;
+
+    margin-top: 5px;
+}
+
+
+.farming-advice {
+    margin-top: 20px;
+
+    padding: 20px;
+
+    background: #edf7e9;
+
+    border-left:
+        5px solid #4b9b50;
+
+    border-radius: 10px;
+}
+
+
+.farming-advice h3 {
+    color: #2d7135;
+
+    margin-bottom: 7px;
+}
+
+
+.farming-advice p {
+    color: #5e6d5f;
+}
+
+
+/* ================= FORM ================= */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+
+.input-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #3e533f;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+
+/* ================= IRRIGATION ================= */
+
+.irrigation-result {
+    margin-top: 25px;
+}
+
+
+.irrigation-card {
+    padding: 25px;
+
+    border-radius: 18px;
+
+    background: white;
+
+    border:
+        1px solid #dcebd8;
+
+    box-shadow:
+        0 5px 18px rgba(35, 91, 35, 0.06);
+}
+
+
+.irrigation-card h3 {
+    color: #276f31;
+
+    margin-bottom: 15px;
+}
+
+
+.irrigation-level {
+    padding: 15px;
+
+    border-radius: 12px;
+
+    margin-bottom: 15px;
+
+    font-size: 19px;
+
+    font-weight: bold;
+}
+
+
+.irrigation-low {
+    background: #e8f5e5;
+
+    color: #277036;
+}
+
+
+.irrigation-medium {
+    background: #fff5d8;
+
+    color: #8b6b13;
+}
+
+
+.irrigation-high {
+    background: #ffe6df;
+
+    color: #9b422d;
+}
+
+
+.irrigation-info {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px;
+
+    margin-top: 18px;
+}
+
+
+.irrigation-info div {
+    padding: 15px;
+
+    background: #f7faf6;
+
+    border-radius: 12px;
+}
+
+
+.irrigation-info small {
+    display: block;
+
+    color: #718071;
+
+    margin-bottom: 4px;
+}
+
+
+.irrigation-info strong {
+    color: #2c6131;
+}
+
+
+/* ================= CROP ================= */
+
+.crop-selector {
+    max-width: 500px;
+
+    margin-bottom: 25px;
+}
+
+
+.empty-box {
+    padding: 35px 20px;
+
+    text-align: center;
+
+    background: #f7faf6;
+
+    border-radius: 16px;
+
+    border: 1px dashed #d4e1d0;
+}
+
+
+.empty-box:first-letter {
+    font-size: 30px;
+}
+
+
+.empty-box h3 {
+    margin-top: 8px;
+
+    color: #456147;
+}
+
+
+.empty-box p {
+    color: #7a847a;
+
+    margin-top: 5px;
+}
+
+
+.crop-info {
+    border-radius: 18px;
+
+    background: #f7faf6;
+
+    padding: 25px;
+}
+
+
+.crop-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+
+.crop-title .emoji {
+    width: 60px;
+
+    height: 60px;
+
+    border-radius: 16px;
+
+    background: #e5f2e0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 32px;
+}
+
+
+.crop-title h3 {
+    color: #286d30;
+
+    font-size: 24px;
+}
+
+
+.crop-title p {
+    color: #708070;
+
+    font-size: 13px;
+}
+
+
+.crop-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 14px;
+}
+
+
+.crop-detail-card {
+    background: white;
+
+    padding: 18px;
+
+    border-radius: 13px;
+
+    border:
+        1px solid #e4ece1;
+}
+
+
+.crop-detail-card h4 {
+    color: #33713a;
+
+    margin-bottom: 7px;
+}
+
+
+.crop-detail-card p {
+    color: #667266;
+
+    font-size: 14px;
+}
+
+
+/* ================= MANDI ================= */
+
+.mandi-filter {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 18px;
+
+    margin-bottom: 20px;
+}
+
+
+.mandi-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+
+    border-radius: 15px;
+
+    background: white;
+
+    box-shadow:
+        0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+
+.mandi-table {
+    width: 100%;
+
+    min-width: 650px;
+
+    border-collapse: collapse;
+}
+
+
+.mandi-table th,
+.mandi-table td {
+    padding: 14px;
+
+    text-align: center;
+
+    border-bottom:
+        1px solid #e6eee4;
+}
+
+
+.mandi-table th {
+    background: #e9f4e5;
+
+    color: #286c32;
+}
+
+
+.mandi-table td {
+    color: #596659;
+}
+
+
+.price {
+    color: #247335;
+
+    font-weight: bold;
+
+    font-size: 17px;
+}
+
+
+.mandi-note {
+    color: #7a8279;
+
+    font-size: 12px;
+
+    margin-top: 15px;
+}
+
+
+/* ================= AGRICULTURE ADVICE ================= */
+
+.advice-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+}
+
+
+.advice-card {
+    background: #f7faf6;
+
+    border: 1px solid #e2ebe0;
+
+    border-radius: 17px;
+
+    padding: 22px;
+
+    transition: 0.25s;
+}
+
+
+.advice-card.clickable {
+    cursor: pointer;
+}
+
+
+.advice-card.clickable:hover {
+    transform: translateY(-5px);
+
+    border-color: #91c493;
+
+    box-shadow:
+        0 8px 20px rgba(42, 99, 42, 0.08);
+}
+
+
+.advice-card > span {
+    font-size: 34px;
+}
+
+
+.advice-card h3 {
+    margin-top: 10px;
+
+    color: #2f6e35;
+}
+
+
+.advice-card p {
+    color: #718071;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+}
+
+
+.advice-card button {
+    margin-top: 15px;
+
+    border: none;
+
+    background: #e4f2df;
+
+    color: #2b7034;
+
+    padding: 8px 11px;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+}
+
+
+.advice-details {
+    margin-top: 25px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 28px;
+
+    border:
+        1px solid #e1ebe0;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+
+.advice-detail-inner h2 {
+    color: #286d31;
+
+    margin-bottom: 15px;
+}
+
+
+.advice-detail-inner h3 {
+    color: #3c5f40;
+
+    margin-bottom: 10px;
+}
+
+
+.advice-detail-inner p {
+    color: #647064;
+
+    margin-bottom: 12px;
+}
+
+
+.advice-detail-inner ul {
+    padding-left: 25px;
+}
+
+
+.advice-detail-inner li {
+    margin: 9px 0;
+
+    color: #5f6d60;
+}
+
+
+.warning-box {
+    margin-top: 18px;
+
+    padding: 15px;
+
+    background: #fff5d9;
+
+    border-left:
+        5px solid #d6a82b;
+
+    border-radius: 9px;
+
+    color: #775d17;
+}
+
+
+/* ================= FARM SAVED ================= */
+
+.saved-message {
+    margin-top: 15px;
+}
+
+
+.success-message {
+    background: #e8f5e4;
+
+    color: #2c7134;
+
+    padding: 15px;
+
+    border-radius: 10px;
+}
+
+
+.error-message {
+    background: #ffe9e5;
+
+    color: #93402e;
+
+    padding: 15px;
+
+    border-radius: 10px;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    margin-top: 50px;
+
+    padding: 35px 7%;
+
+    background: #1f4f27;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+
+.footer h2 {
+    margin-bottom: 7px;
+}
+
+
+.footer p {
+    color: #d6e6d7;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .forecast {
+        grid-template-columns:
+            repeat(4, 1fr);
+    }
+
+
+    .advice-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .weather-main {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .header {
+        padding: 12px 4%;
+
+        position: relative;
+    }
+
+
+    .logo-area h1 {
+        font-size: 19px;
+    }
+
+
+    .location-btn {
+        padding: 9px 11px;
+
+        font-size: 12px;
+    }
+
+
+    .hero {
+        width: 94%;
+
+        margin: 20px auto;
+
+        padding: 28px 22px;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .hero-icon {
+        align-self: center;
+
+        min-width: 120px;
+
+        width: 120px;
+
+        height: 120px;
+
+        font-size: 60px;
+    }
+
+
+    .section {
+        width: 94%;
+
+        padding: 22px 17px;
+
+        margin: 20px auto;
+
+        border-radius: 17px;
+    }
+
+
+    .section-heading {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .mandi-filter {
+        grid-template-columns: 1fr;
+    }
+
+
+    .weather-stats {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+
+    .forecast {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .crop-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .advice-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .irrigation-info {
+        grid-template-columns: 1fr;
+    }
+
+
+    .current-weather {
+        padding: 18px;
+
+        gap: 12px;
+    }
+
+
+    .big-weather-icon {
+        font-size: 50px;
+
+        min-width: 60px;
+    }
+
+
+    .current-weather h3 {
+        font-size: 30px;
+    }
+
+
+    .footer {
+        flex-direction: column;
+
+        padding: 30px 6%;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .weather-stats {
+        gap: 6px;
+    }
+
+
+    .weather-stats div {
+        padding: 13px 5px;
+    }
+
+
+    .weather-stats b {
+        font-size: 14px;
+    }
+
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+}
